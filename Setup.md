@@ -9,4 +9,6 @@ I'm using a schema whose owner is "vector". You can use whatever you want, but i
 * ENDPOINT (for GenAI service)
 * COMPARTMENT_OCID
 
+Using sqlplus you can create the tables with the script **create_tables.sql**
+
 2. For the local conda environment see: requirements.txt (WIP)
