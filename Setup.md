@@ -1,0 +1,12 @@
+To setup the environment for the demo
+
+1. Create the schema in the Oracle DB
+I'm using a schema whose owner is "vector". You can use whatever you want, but in your directory, where you run NB and Python code, you need to have a file called config_private.py, where you set
+* DB_USER (e.g: vector)
+* DB_PWD
+* DB_HOST_IP
+* DB_SERVICE
+* ENDPOINT (for GenAI service)
+* COMPARTMENT_OCID
+
+2. For the local conda environment see: requirements.txt (WIP)
