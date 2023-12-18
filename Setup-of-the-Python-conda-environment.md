@@ -18,7 +18,7 @@ Or simply download the file requirements.txt
 
 pip install -r requirements.txt
 
-5. You need to replace two libraries /this step is only needed for LA 
+5. You need to replace two libraries (this step is only needed for LA) 
 
 pip install <name of whl for oci>
 
