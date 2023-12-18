@@ -20,9 +20,13 @@ pip install -r requirements.txt
 
 5. You need to replace two libraries (this step is only needed for LA) 
 
-pip install <name of whl for oci>
+oci
 
-pip install <name of whl for oracledb>
+oracledb
+
+pip install (name of whl file  for oci)
+
+pip install (name of whl for oracledb)
 
 Ignore any warning
 
