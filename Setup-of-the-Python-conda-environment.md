@@ -4,7 +4,7 @@ These are the steps that you need to follow:
 
 2. create a brand new conda env with
 ```
-conda -n your_name python==3.9
+conda create -n your_name python==3.9
 ```
 3. Activate the env
 ```
