@@ -14,6 +14,5 @@ Using sqlplus you can create the tables with the script **create_tables.sql**
 
 2. For the local conda environment see: requirements.txt (WIP)
 
-For Oracle Vector DB and GenAI LA we need to use:
+For Oracle Vector DB we need to use:
 * oracledb version: 2.0.0.dev20231121
-* oci version: 2.112.1+preview.1.1649
