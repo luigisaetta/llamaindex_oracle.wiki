@@ -23,7 +23,6 @@ pip install -r requirements.txt
 * oracledb
 
 ```
-pip install (name of whl file  for oci)
 pip install (name of whl for oracledb)
 ```
 Ignore any warning
