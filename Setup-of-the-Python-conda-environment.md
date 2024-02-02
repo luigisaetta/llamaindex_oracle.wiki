@@ -19,7 +19,6 @@ Or simply download the file requirements.txt
 pip install -r requirements.txt
 ```
 5. You need to replace two libraries (this step is only needed for LA) 
-* oci
 * oracledb
 
 ```
