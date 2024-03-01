@@ -1,6 +1,6 @@
 These are the steps that you need to follow:
 
-1. Install anaconda on your Mac/Laptop (only tested for now on Mac)
+1. Install anaconda on your Mac/Laptop/LInux VM (only tested for now on Mac and Linux Ubuntu)
 
 2. create a brand new conda env with
 ```
